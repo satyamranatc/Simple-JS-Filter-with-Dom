@@ -1,0 +1,99 @@
+/* Basic CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+#Main
+{
+    min-height: 100vh;
+    width: 100vw;
+}
+
+#SearchBox
+{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+#SearchBox input
+{
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    outline: none;
+    background-color: transparent;
+    color: white;
+}
+
+#Container
+{
+    height: 100%;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px 20px;
+}
+
+.Card
+{
+    height: 400px;
+    min-width: 330px;
+    flex: 1;
+    background-color: white;
+    box-shadow: 1px 3px 5px gray;
+    overflow: hidden;
+    border-radius: 11px;
+    transition: 0.2s;
+}
+
+.Card img
+{
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+
+.CardInfo
+{
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.CardInfo h2
+{
+    margin-bottom: 10px;
+}
+.CardInfo p
+{
+    margin-bottom: 10px;
+}
+.CardInfo button
+{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 11px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.Card:hover
+{
+    cursor: pointer;
+    transform: scale(0.95) rotate(2deg);
+}
